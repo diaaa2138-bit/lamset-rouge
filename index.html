@@ -30,7 +30,7 @@ body.locked>*:not(#lock){display:none}#lock{align-items:center;justify-content:c
 <script>
 var LOGO='<svg viewBox="0 0 48 48" width="42" height="42"><circle cx="24" cy="24" r="23" fill="#fce4ec" stroke="#c2185b" stroke-width="2"/><rect x="19" y="25" width="10" height="12" rx="2" fill="#c2185b"/><rect x="20" y="20" width="8" height="5" fill="#880e4f"/><path d="M20 20L24 9l4 11z" fill="#e91e63"/><path d="M36 9l1.2 3 3 1.2-3 1.2L36 17l-1.2-2.6-3-1.2 3-1.2z" fill="#f48fb1"/></svg>';
 var PL={sell:'صرف (بيع)',price:'تعديل سعر البيع وقت الصرف',recv:'وارد (استلام بضاعة)',cost:'رؤية سعر الشراء والأرباح',items:'إضافة/تعديل الأصناف',count:'الجرد',sup:'الموردين',exp:'المصروفات',rep:'تقارير المبيعات',cash:'جرد الخزنة',del:'حذف الحركات',disc:'خصم على الفاتورة',ret:'المرتجعات',cust:'العملاء والبيع الآجل'};
-var FB={key:'AIzaSyApdWMtnnpxRyrPEXCB3gxzeI3NIFr_ZMk',db:'https://rawayda-3f39f-default-rtdb.europe-west1.firebasedatabase.app'};/* الصق هنا Web API Key و Database URL قبل الرفع (أو هيطلبهم البرنامج مرة واحدة على كل جهاز) */
+var FB={key:'AIzaSyBj5Z4vfo6KbZT4k5dKsmlWTy2K-xdjna4',db:'https://roro-c8ad9-default-rtdb.europe-west1.firebasedatabase.app'};/* الصق هنا Web API Key و Database URL قبل الرفع (أو هيطلبهم البرنامج مرة واحدة على كل جهاز) */
 var S,U=null,CUR='mv',MT='out',IQ='',ED=null,RM='',XS=0,FL='',TOK=null,UID=null,RT=null,TEXP=0,SYNC=0,REM={},LASTR='',LASTV='',DIRTY=0,PEND=0,POLL=0,DEVID=(function(){try{var d=localStorage.getItem('cosDev');if(!d){d=String(nid());localStorage.setItem('cosDev',d)}return d}catch(e){return 'x'}})();
 function nid(){return Date.now()*1000+Math.floor(Math.random()*1000)}
 function load(){S={place:'اسم المحل',users:[],items:[],moves:[],sups:[],pays:[],exps:[],counts:[],cash:[],log:[],shifts:[],cashOpen:0}}
